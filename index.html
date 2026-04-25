@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #2e383b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .weather {
+      background: rgb(118, 111, 111);
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 350px;
+      height: 350PX;
+    }
+    input {
+      padding: 8px;
+      width: 80%;
+    }
+    button {
+      padding: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    .result {
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+<form onsubmit="getweather(); return false;" >
+  <div class="weather">
+    
+    <h2>Weather App</h2>
+    <h3 id="mm">click now</h3>
+    <input type="text" id="city" placeholder="Enter city name">
+    <br>
+    <br>
+    <button>Get Weather</button>
+   
+  </div>
+</form>
+  
+
+ <script src="./index.js"></script> 
+
+
+</body>
+</html>
